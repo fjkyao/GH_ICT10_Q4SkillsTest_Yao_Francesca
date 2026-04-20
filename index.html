@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Skills Test: Attendance Checker</title>
+
+    <py-config>
+        packages = ['numpy', 'matplotlib']
+    </py-config>
+
+    <style>
+        body {
+            background-color: #36abab;
+            color: #580e0e;
+            font-family:'Courier New', Courier, monospace;
+        }
+        
+        .container {
+            text-align: center;
+            background-color: beige;
+            padding: 20px;
+            float: left;
+            margin-left: 50px;
+            margin-top: 25px;
+            border-radius: 50px;
+            border: solid #c11f1f 3px;
+        }
+
+        #button {
+            background-color: #e24b4b;
+            color: white;
+            border: solid #1fc1c1 1px;
+            border-radius: 5px;
+            padding: 5px;
+            margin-top: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>
+            <h2>Attendance Tracker</h2>
+        </div>
+        <form>
+            <label for="wd">Select Day:</label><br>
+            <select id="wd" name="wd">
+                <option value="mon">Monday</option>
+                <option value="tues">Tuesday</option>
+                <option value="wed">Wednesday</option>
+                <option value="thurs">Thursday</option>
+                <option value="fri">Friday</option>
+            </select><br>
+            <label for="att">Absences</label><br>
+            <input type="number" id="att" name="att" placeholder="input the number"><br>
+            <input type="button" id="button" py-click="numpy" value="submit">
+        </form>
+    </div>
+    <div id="output"></div>
+    <py-script src='main.py'></py-script>
+</body>
+</html>
